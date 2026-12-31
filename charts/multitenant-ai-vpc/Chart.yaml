@@ -1,0 +1,6 @@
+apiVersion: v2
+name: multitenant-ai-vpc
+description: Private VPC Helm chart for multi-tenant AI workloads with RLS and FinOps enforcement
+type: application
+version: 0.1.0
+appVersion: "0.1.0"

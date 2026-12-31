@@ -1,0 +1,15 @@
+replicaCount: 3
+image:
+  repository: ghcr.io/lois4801/ai-governance-gateway
+  tag: "0.1.0"
+  pullPolicy: IfNotPresent
+vpc:
+  postgresCidr: "10.20.0.0/16"
+  postgresPort: 5432
+resources:
+  requests:
+    cpu: "250m"
+    memory: "256Mi"
+  limits:
+    cpu: "1000m"
+    memory: "1Gi"
